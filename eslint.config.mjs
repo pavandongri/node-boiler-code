@@ -8,7 +8,15 @@ import tseslint from "typescript-eslint";
 
 export default defineConfig([
   {
-    ignores: ["dist/**", "node_modules/**", "logs/**", "coverage/**", "*.config.js", "*.config.mjs"]
+    ignores: [
+      "dist/**",
+      "node_modules/**",
+      "logs/**",
+      "coverage/**",
+      "*.config.js",
+      "*.config.mjs",
+      "drizzle.config.ts"
+    ]
   },
 
   eslint.configs.recommended,
