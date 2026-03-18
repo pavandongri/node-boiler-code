@@ -17,7 +17,7 @@ export const errorHandler = (err: unknown, req: Request, res: Response, next: Ne
   const error =
     err instanceof ApiError
       ? err
-      : new ApiError(HTTP_STATUS.INTERNAL_SERVER_ERROR, HTTP_MESSAGES.ERROR.INTERNAL_SERVER_ERROR);
+      : new ApiError(HTTP_MESSAGES.ERROR.INTERNAL_SERVER_ERROR, HTTP_STATUS.INTERNAL_SERVER_ERROR);
 
   const logData = {
     requestId,
